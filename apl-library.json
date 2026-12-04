@@ -1,0 +1,20 @@
+{
+  "name": "pytrec_eval_terrier",
+  "package": "pytrec_eval-terrier",
+  "version": "1.0.0",
+  "title": "مكتبة pytrec_eval_terrier — مكتبة pytrec_eval للغة APL للغة APL",
+  "description": "مكتبة pytrec_eval للغة APL. كلمات عربية للغة APL تلف حزمة pytrec_eval.",
+  "entry": "pytrec_eval_terrier_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytrec_eval-terrier"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytrec_eval_terrier"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytrec_eval_terrier"
+}
