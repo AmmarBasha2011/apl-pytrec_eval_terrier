@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pytrec_eval_terrier للغة APL
 
 مكتبة pytrec_eval للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytrec_eval`.
